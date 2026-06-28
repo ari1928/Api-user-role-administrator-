@@ -1,0 +1,6 @@
+{
+  "name": "User Role Management API",
+  "description": "Role-Based Access Control (RBAC) API built with Node.js, Express, and an interactive React management dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
